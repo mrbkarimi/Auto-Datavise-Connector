@@ -22,7 +22,7 @@ The Windows program that runs your [Auto Datavise](https://mystructauto.com/data
 The installer is not digitally signed, so Windows may say that the publisher is unknown. The release notes give the file's SHA-256 fingerprint, so you can check your download:
 
 ```powershell
-Get-FileHash .\StructAuto_Datavise_0.2.2_Setup.exe
+Get-FileHash .\StructAuto_Datavise_*_Setup.exe
 ```
 
 ## Requirements
